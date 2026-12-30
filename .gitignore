@@ -1,0 +1,25 @@
+# 1. Database Files (Sabse Zaroori)
+# Aapka database aur test data GitHub par nahi jana chahiye
+*.db
+*.sqlite
+*.sqlite3
+
+# 2. Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Virtual Environment
+venv/
+env/
+.venv/
+
+# 4. VS Code Settings
+.vscode/
+
+# 5. OS Files
+.DS_Store
+Thumbs.db
+
+# 6. Environment Variables (Agar future mein use karo)
+.env
